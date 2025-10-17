@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prathamesh Suraj - Web Portfolio</title>
+  <style>
+    /* Basic reset + fonts fallback */
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; background:linear-gradient(180deg,#ecfeff,#ffffff); color:#0f172a; line-height:1.4; min-height:100vh}
+
+    /* Layout */
+    .container{max-width:900px;margin:28px auto;padding:24px}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0;background:#0f766e;color:#fff;border-radius:10px;padding-left:18px;padding-right:18px;box-shadow:0 6px 18px rgba(15,118,110,0.12)}
+    nav h1{font-weight:700}
+    nav ul{display:flex;gap:14px;list-style:none}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-size:14px}
+    nav a:hover{text-decoration:underline}
+
+    header{display:flex;gap:20px;align-items:center;padding:26px 14px}
+    .avatar{width:96px;height:96px;border-radius:999px;border:4px solid #5eead4;display:inline-block;background:#e6fffa;flex:0 0 96px; display:flex;align-items:center;justify-content:center}
+    .avatar span{font-size:32px;color:#065f46;font-weight:700}
+
+    h2.section-title{color:#065f46;font-size:22px;margin-bottom:8px}
+    p.lead{color:#334155;max-width:780px}
+
+    .card{background:#fff;border-radius:12px;padding:16px;margin-top:18px;box-shadow:0 8px 30px rgba(2,6,23,0.06)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .skill{background:#0f766e;color:white;padding:6px 10px;border-radius:999px;font-size:13px;box-shadow:0 6px 18px rgba(15,118,110,0.12)}
+    .projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:12px}
+
+    footer{margin-top:22px;padding:12px;border-radius:10px;text-align:center;background:linear-gradient(90deg,#0284c7,#0ea5e9);color:white;font-size:13px}
+
+    /* small screens */
+    @media (max-width:600px){
+      header{flex-direction:column;align-items:center;text-align:center}
+      nav ul{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <nav>
+      <h1>Prathamesh Suraj</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header id="about">
+      <div class="avatar" aria-hidden="true"><span>P</span></div>
+      <div>
+        <h2 class="section-title">About Me</h2>
+        <p class="lead"><strong>Prathamesh Suraj</strong> — a tech enthusiast and aspiring web developer. I enjoy building practical web projects using HTML, CSS, and JavaScript. My aim is to create solutions that solve real problems and are easy to use.</p>
+      </div>
+    </header>
+
+    <section id="objective" class="card">
+      <h3 class="section-title">🎯 Objective</h3>
+      <p>To contribute as a front-end developer, applying technical knowledge and creativity to design efficient, responsive web solutions while learning modern web technologies.</p>
+    </section>
+
+    <section id="skills" class="card">
+      <h3 class="section-title">🧠 Skills</h3>
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Tailwind (basics)</div>
+        <div class="skill">C / C++</div>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h3 class="section-title">🚀 Projects</h3>
+      <div class="projects-grid">
+        <div style="padding:10px;border-radius:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);box-shadow:0 6px 18px rgba(2,6,23,0.04)">
+          <strong>Arduino Based Dustbin</strong>
+          <p style="font-size:13px;color:#475569;margin-top:6px">Used Arduino UNO and ultrasonic sensors to make a self-opening smart dustbin system for better hygiene and automation.</p>
+        </div>
+        <div style="padding:10px;border-radius:10px;background:linear-gradient(180deg,#ffffff,#f8fafc);box-shadow:0 6px 18px rgba(2,6,23,0.04)">
+          <strong>Smart Irrigation System (IoT)</strong>
+          <p style="font-size:13px;color:#475569;margin-top:6px">Arduino-based automatic watering system using soil moisture sensors and a water pump controller.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="card">
+      <h3 class="section-title">🎓 Education</h3>
+      <p>B.Tech in Computer Science — Sakec College of Engineering, Mumbai (2024 - 28)</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h3 class="section-title">📬 Contact</h3>
+      <p style="color:#334155">Let's connect:</p>
+       <p>📧 <a href="mailto:prathameshsuraj@gmail.com" class="text-blue-600 hover:underline">prathameshsuraj@gmail.com</a></p>
+      <p>📱 +91 98765 43210</p>
+      <p>🐙 <a href="https://github.com/neharr-del/web-resume.git" class="text-blue-600 hover:underline">github.com</a></p>
+    </div>
+
+    </section>
+
+    </div>
+</body>
+</html>
